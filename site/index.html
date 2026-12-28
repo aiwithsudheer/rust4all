@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Sudheer T (AI With Sudheer)" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rust4All — Learn Rust visually</title>
+    <meta
+      name="description"
+      content="Explore Rust through 20 interactive visual lessons. Trace ownership, experiment with borrowing and see UTF-8 bytes, one line at a time."
+    />
+    <meta property="og:title" content="Rust4All — Learn Rust visually" />
+    <meta
+      property="og:description"
+      content="Follow a value from its first binding to its last borrow in 20 interactive Rust lessons."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/crab.png" />
+    <link
+      rel="preload"
+      href="assets/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="assets/valley.webp" media="(min-width: 1101px)" as="image" />
+    <link rel="preload" href="assets/valley-mobile.webp" media="(max-width: 1100px)" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="assets/icons.js" defer></script>
+    <script src="lessons.js" defer></script>
+    <script src="diagrams.js" defer></script>
+    <script src="atlas.js" defer></script>
+    <script src="lab.js" defer></script>
+    <script src="explore.js" defer></script>
+    <link rel="stylesheet" href="explore.css" />
+  </head>
+  <body>
+    <a href="#content" class="skip">Skip to content</a>
+    <header id="header"></header>
+    <main tabindex="-1" id="content">
+      <noscript
+        >Please enable JavaScript to use the interactive lessons.
+        <a href="assets/rust-in-translation.png">Download the Rust comparison chart</a>.</noscript
+      >
+    </main>
+    <footer>
+      <div class="wrap row">
+        <a class="brand" href="#home"
+          ><img width="34" height="34" src="assets/19.webp" alt="" />Rust4All</a
+        ><span class="credit">Created by <a class="authorLink" href="https://www.linkedin.com/in/aiwithsudheer/" target="_blank" rel="noopener noreferrer" aria-label="Sudheer T (AI With Sudheer) on LinkedIn"><b>Sudheer T</b> (AI With Sudheer) <img src="assets/linkedin.svg" width="17" height="17" alt="" /></a></span><a href="#resources">Resources</a
+        ><button id="local">Local progress</button>
+      </div>
+      <div class="wrap contribute">
+        <div><strong>Help improve Rust4All</strong>
+          <p>Found a mistake or a clearer way to explain something? I welcome corrections, examples and pull requests.</p>
+        </div>
+        <a class="secondary" href="https://github.com/aiwithsudheer/rust4all" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/aiwithsudheer/rust4all/issues/new" target="_blank" rel="noopener noreferrer">Suggest an edit ↗</a>
+      </div>
+    </footer>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
